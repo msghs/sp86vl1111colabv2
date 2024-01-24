@@ -3618,7 +3618,7 @@
   "train/Use current settings for previews/visible": true,
   "train/Use current settings for previews/value": false,
   "train/Log directory/visible": true,
-  "train/Log directory/value": "/content/sp86vl1111/train/log/embeddings",
+  "train/Log directory/value": "/content/sp86vl1111v2/train/log/embeddings",
   "train/Hypernetwork/visible": true,
   "train/Hypernetwork/value": null,
   "train/Name/visible": true,
